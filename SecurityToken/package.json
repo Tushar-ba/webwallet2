@@ -1,0 +1,27 @@
+{
+  "name": "erc3643-security-token",
+  "version": "2.2.0",
+  "description": "Full ERC-3643 compliant security token with modular architecture (Upgradeable) - Comprehensive Test Coverage",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:amoy": "hardhat run scripts/deploy.js --network polygonAmoy",
+    "deploy:holesky": "hardhat run scripts/deploy.js --network holesky",
+    "deploy:hoodi": "hardhat run scripts/deploy.js --network hoodi",
+    "deploy:mumbai": "hardhat run scripts/deploy.js --network mumbai",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "hardhat": "^2.26.1",
+    "solidity-coverage": "^0.8.12"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "@openzeppelin/contracts-upgradeable": "^5.4.0",
+    "dotenv": "^16.0.0"
+  }
+}
